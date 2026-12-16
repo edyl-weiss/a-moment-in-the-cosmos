@@ -62,6 +62,8 @@ export const SCHEDULE = {
       "e-eso2320a",
       "h-potw2502a",
       "e-potw2450a",
+      "nasa-roman-orion-nebula",
+      "nasa-roman-carina-nebula-complex",
       "n-iotw2530a",
       "e-eso2518a",
       "n-noirlab2507a",
@@ -481,8 +483,11 @@ export const SCHEDULE = {
       "nasa-galaxy-leda-1313424-advanced-camera-for-surveys-image",
       "w-potm2312a",
       "n-noirlab2501a",
-      "nasa-galaxy-cluster-plck-g1657-nircam-image",
+      "nasa-roman-large-magellanic-cloud",
+      "nasa-roman-abell-3128",
+      "nasa-roman-fornax-a",
       "n-iotw2434a",
+      "nasa-galaxy-cluster-plck-g1657-nircam-image",
       "h-potw2517a",
       "h-heic2505i",
       "w-weic2211a",
@@ -1475,6 +1480,7 @@ export const SCHEDULE = {
       "n-ann23013a",
       "h-heic2105a",
       "w-arp220a",
+      "nasa-roman-galactic-center",
       "w-weic2219a",
       "nasa-terzan-12",
       "esa-euclid20231107d",
@@ -1800,6 +1806,191 @@ export const SCHEDULE = {
       "w-potm2412a",
       "w-weic2518a",
       "e-ann14045a"
+    ],
+    "43": [
+      "e-potw2637a",
+      "h-potm2610a",
+      "e-potw2642a"
+    ],
+    "44": [
+      "w-potm2411a",
+      "w-potm2610a",
+      "n-iotw2537a"
+    ],
+    "45": [
+      "w-potm2606a",
+      "w-potm2512a",
+      "e-potw2641a"
+    ],
+    "46": [
+      "h-potm2607a",
+      "h-heic2505f",
+      "e-potw2630a"
+    ],
+    "47": [
+      "w-potm2604b",
+      "h-potw2536a",
+      "n-iotw2526a"
+    ],
+    "48": [
+      "w-weic2422a",
+      "w-weic2514a",
+      "e-potw2536a"
+    ],
+    "49": [
+      "h-potm2604a",
+      "w-potm2409a",
+      "e-potw2535a"
+    ],
+    "50": [
+      "w-potm2407a",
+      "w-weic2517d",
+      "n-iotw2524a"
+    ],
+    "51": [
+      "w-weic2420a",
+      "h-potm2606a",
+      "e-potw2532a"
+    ],
+    "52": [
+      "h-potw2549a",
+      "n-noirlab2424a",
+      "e-potw2530a"
+    ],
+    "53": [
+      "w-weic2610c",
+      "w-potm2408a",
+      "n-iotw2523a"
+    ],
+    "54": [
+      "w-potm2405a",
+      "w-weic2411a",
+      "n-iotw2521a"
+    ],
+    "55": [
+      "spitzer-ssc2024-02a",
+      "w-weic2407a",
+      "e-potw2520a"
+    ],
+    "56": [
+      "w-weic2423a",
+      "w-weic2620a",
+      "e-potw2516a"
+    ],
+    "57": [
+      "w-potm2403a",
+      "h-potw2528a",
+      "n-iotw2514a"
+    ],
+    "58": [
+      "n-iotw2451a",
+      "n-noirlab2529a",
+      "e-potw2514b"
+    ],
+    "59": [
+      "w-weic2522b",
+      "w-weic2425c",
+      "e-potw2511a"
+    ],
+    "60": [
+      "w-potm2310a",
+      "w-weic2417a",
+      "n-ann23034a"
+    ],
+    "61": [
+      "n-iotw2608a",
+      "w-potm2404a",
+      "e-potw2510b"
+    ],
+    "62": [
+      "w-potm2402a",
+      "w-weic2605d",
+      "n-iotw2510a"
+    ],
+    "63": [
+      "w-weic2410c",
+      "e-eso2503a",
+      "e-potw2509a"
+    ],
+    "64": [
+      "n-noirlab2524a",
+      "e-potw2604a",
+      "e-2024_09_30_ELT_comet"
+    ],
+    "65": [
+      "chandra-838l",
+      "w-weic2331a",
+      "n-iotw2334a"
+    ],
+    "66": [
+      "n-noirlab2315a",
+      "w-weic2411d",
+      "e-potw2447a"
+    ],
+    "67": [
+      "n-noirlab2521a",
+      "h-potw2516a",
+      "n-iotw2446a"
+    ],
+    "68": [
+      "w-weic2408a",
+      "w-weic2415a",
+      "n-iotw2445a"
+    ],
+    "69": [
+      "n-noirlab2521bq",
+      "e-eso2413d",
+      "e-potw2443a"
+    ],
+    "70": [
+      "n-noirlab2521ak",
+      "h-potw2552a",
+      "n-iotw2444a"
+    ],
+    "71": [
+      "w-weic2327a",
+      "weic2301a",
+      "n-iotw2443a"
+    ],
+    "72": [
+      "n-noirlab2521ae",
+      "e-potw2623a",
+      "e-potw2431a"
+    ],
+    "73": [
+      "n-noirlab2521ad",
+      "e-eso2407a",
+      "n-iotw2442a"
+    ],
+    "74": [
+      "nasa-galaxy-cluster-macs-j1423-nircam-image",
+      "e-eso2320a",
+      "n-iotw2441a"
+    ],
+    "75": [
+      "n-iotw2543a",
+      "n-ann23013a",
+      "e-potw2303a"
+    ],
+    "76": [
+      "n-noirlab2416a",
+      "h-potw2502a",
+      "n-iotw2437a"
+    ],
+    "77": [
+      "nasa-galaxy-leda-1313424-advanced-camera-for-surveys-image",
+      "h-heic2105a",
+      "n-iotw2436a"
+    ],
+    "78": [
+      "w-potm2312a",
+      "e-potw2450a",
+      "e-potw2348a"
+    ],
+    "79": [
+      "n-noirlab2501a",
+      "w-arp220a",
+      "n-iotw2433a"
     ]
   }
 };

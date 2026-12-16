@@ -8,7 +8,8 @@ that is re-sorted by a score measured in days: the release date (newer first), p
   - a famous object (one with a well-known name: the Orion Nebula, the Pillars of Creation, the Whirlpool…),
   - a colorful image (narrowband filters that pick out glowing gases, or four or more assigned colors),
   - a headline release (press release or Picture of the Month) over an archive or weekly picture,
-  - Webb data (a modest nudge, not a rule).
+  - Webb data (a modest nudge, not a rule),
+  - the Roman Space Telescope's first images, which go first.
 Any photograph in the collection that the schedule doesn't list yet is added. Idempotent for a given day.
 """
 import json, os, re, sys, glob
@@ -23,6 +24,7 @@ FAMOUS = 500
 COLORFUL = 250
 HEADLINE = 150
 WEBB = 90                     # a nudge, not a rule
+ROMAN = 5000                  # the Roman Space Telescope's first images (December 2026) go to the front of their categories
 VARIETY = 900                 # a different observatory may jump ahead by up to this many days
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'names'))
@@ -43,6 +45,7 @@ def head_start(r, webb):
     rec = r['recognition']['text']
     if re.search(r'press-release|Picture of the Month|science release|First Look|image release', rec): days += HEADLINE
     if webb: days += WEBB
+    if r['id'].startswith('nasa-roman-'): days += ROMAN
     return days
 
 def parse_date(s):
